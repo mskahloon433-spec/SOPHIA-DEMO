@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sollis Health — Sophia Demo</title>
+
+    <script
+      src="https://cdn.jsdelivr.net/gh/VapiAI/html-script-tag@latest/dist/assets/index.js"
+      defer
+      async
+    ></script>
+  </head>
+  <body style="font-family: system-ui; padding: 24px;">
+    <h1>Sophia (Sollis Health) — Voice Demo</h1>
+    <p>Click the widget to start a call.</p>
+
+    <script>
+      window.addEventListener('load', () => {
+        window.vapiSDK.run({
+          apiKey: 'YOUR_PUBLIC_VAPI_KEY',
+          assistant: '36b28da8-06ea-44ba-b8a4-c85bc28924d0',
+          config: { position: 'bottom-right' }
+        });
+      });
+    </script>
+  </body>
+</html>
